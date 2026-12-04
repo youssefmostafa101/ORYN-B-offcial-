@@ -11,11 +11,11 @@
   "author": "ORYN-B",
   "summary": "Loading is one way researchers raise muscle creatine stores faster. It is not the only approach—and the whole product label still matters.",
   "keywords": ["do you need to load creatine", "creatine loading phase", "creatine without loading", "creatine loading vs daily dose"],
-  "image": "/assets/blog/creatine-loading.png",
-  "imageAlt": "An educational comparison of faster creatine loading and a more gradual daily approach, with a reminder to read the complete product label",
-  "ctaLabel": "See OUTPUT's ingredient information",
-  "ctaUrl": "/#ingredients-output",
-  "editorialNote": "Prepared by ORYN-B from the primary research and NIH reference below. This article has not been clinically reviewed. It discusses ingredient research, not a trial of OUTPUT or individualized dosing advice. Product details on the current pre-launch site remain subject to final label verification.",
+  "image": "/marketing/examples/label-journal.jpg",
+  "imageAlt": "ORYN-B Journal cover about reading the serving line on a label",
+  "ctaLabel": "See the launch offer",
+  "ctaUrl": "/#offer",
+  "editorialNote": "Prepared by ORYN-B from the primary research and NIH reference below. This article has not been clinically reviewed. It discusses ingredient research, not a trial of STRONG or individualized dosing advice. Product details on the current pre-launch site remain subject to final label verification.",
   "sources": [
     {"label": "Hultman et al. (1996): Muscle creatine loading in men. Journal of Applied Physiology. DOI: 10.1152/jappl.1996.81.1.232", "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/"},
     {"label": "NIH Office of Dietary Supplements: Exercise and Athletic Performance — health professional fact sheet", "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"},
@@ -75,9 +75,9 @@ A scoop measures the whole powder. It does not necessarily measure only creatine
 
 If you multiply the scoops, you multiply those other ingredients too. A published protocol for creatine alone does not establish that taking several servings of a complete formula is appropriate.
 
-ORYN-B's current pre-launch site describes OUTPUT as a creatine hydration powder with electrolytes. It lists ingredient and serving information in the [OUTPUT ingredients section](/#ingredients-output). The final product label must govern actual use.
+ORYN-B's current pre-launch site describes STRONG as a creatine hydration powder with electrolytes. It lists ingredient and serving information in the [STRONG ingredients section](/#inside). The final product label must govern actual use.
 
-We are not presenting OUTPUT as a loading product or claiming that its finished formula was tested in the studies above. Do not turn the research amounts in this article into a multi-scoop plan for OUTPUT.
+We are not presenting STRONG as a loading product or claiming that its finished formula was tested in the studies above. Do not turn the research amounts in this article into a multi-scoop plan for STRONG.
 
 ### A label-reading example
 
@@ -107,11 +107,11 @@ No. The research above shows that stores can rise using a more gradual daily app
 
 No. Loading should not be treated as an on/off switch. The evidence discussed here concerns different ways and timescales of accumulation; it does not promise an individual performance outcome.
 
-### Should I take extra OUTPUT scoops to copy a research protocol?
+### Should I take extra STRONG scoops to copy a research protocol?
 
-No. This article is not a multi-scoop instruction. OUTPUT is a blended formula, and its final label directions must be followed. Ask a qualified clinician about individual suitability rather than adapting a pure-ingredient protocol yourself.
+No. This article is not a multi-scoop instruction. STRONG is a blended formula, and its final label directions must be followed. Ask a qualified clinician about individual suitability rather than adapting a pure-ingredient protocol yourself.
 
-### Is this a clinical review of OUTPUT?
+### Is this a clinical review of STRONG?
 
 No. It is a brand-authored educational article about creatine research. The cited studies are not trials of ORYN-B's finished product, and no clinical reviewer has been assigned to this article.
 

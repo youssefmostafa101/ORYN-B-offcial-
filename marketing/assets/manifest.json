@@ -1,0 +1,41 @@
+{
+  "provenance": "All 12 supplied mockups inspected at 2048 × 2048 pixels. The render pipeline uses the matching website derivatives to preserve the published pack art. Version by Git blob.",
+  "assets": [
+    {
+      "path": "images/calm/1-cover-1200.webp"
+    },
+    {
+      "path": "images/calm/2-front-capsules-1200.webp"
+    },
+    {
+      "path": "images/calm/3-spill-1200.webp"
+    },
+    {
+      "path": "images/calm/4-capsules-1200.webp"
+    },
+    {
+      "path": "images/calm/5-float-1200.webp"
+    },
+    {
+      "path": "images/hero/calm-cutout-600.webp"
+    },
+    {
+      "path": "images/hero/strong-cutout-800.webp"
+    },
+    {
+      "path": "images/strong/1-cover-1200.webp"
+    },
+    {
+      "path": "images/strong/2-front-powder-1200.webp"
+    },
+    {
+      "path": "images/strong/3-scoop-1200.webp"
+    },
+    {
+      "path": "images/strong/4-float-1200.webp"
+    },
+    {
+      "path": "images/strong/5-powder-1200.webp"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "session-log",
+    "section": "Training notes",
+    "title": "Log the setup first.",
+    "note": "A weight means more when you can repeat the setup.",
+    "steps": [
+      "Write down the exercise and machine.",
+      "Record the seat or pin setting.",
+      "Add the weight and completed reps."
+    ],
+    "layout": "ledger",
+    "instagram": "Save this next to your training log. The next time you use a different machine, give it a separate entry.",
+    "facebook": "A machine setting can change what last week’s number means. Give each machine its own entry and record the setup with the working weight.",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "serving-line",
+    "section": "Label reading",
+    "title": "Start at serving size.",
+    "note": "The amount beside an ingredient belongs to the serving shown on the panel.",
+    "steps": [
+      "Find the serving size at the top.",
+      "Read the number and its unit together.",
+      "Keep the directions beside the facts."
+    ],
+    "layout": "three-steps",
+    "instagram": "One label-reading habit for your next comparison. Save the three checks. #SupplementFacts",
+    "facebook": "Comparing two labels? Write their serving sizes above the ingredient amounts before you compare them.",
+    "sku": "strong",
+    "source": "nih-label"
+  },
+  {
+    "id": "end-work",
+    "section": "Evening routine",
+    "title": "Leave yourself a first step.",
+    "note": "Before closing your laptop, write the next action in words you can follow tomorrow.",
+    "steps": [
+      "Choose the unfinished task.",
+      "Name the file, person or object.",
+      "Write the first action you’ll take."
+    ],
+    "layout": "margin-note",
+    "instagram": "Try replacing “finish the project” with “open the draft and rewrite the first paragraph.” Save it for your next shutdown.",
+    "facebook": "Before you stop work, leave a single next action on your desk. “Open the draft and rewrite the first paragraph” is easier to start than “finish the project.”",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "kit-check",
+    "section": "Training notes",
+    "title": "Pack for the session.",
+    "note": "Start with tomorrow’s session and pack for that one session.",
+    "steps": [
+      "Put shoes and kit beside the bag.",
+      "Check that the bottle cap closes.",
+      "Put your notebook where you can reach it."
+    ],
+    "layout": "checklist",
+    "instagram": "Use this at the door before your next session. #TrainingRoutine",
+    "facebook": "Tomorrow morning’s packing list fits on one card. What belongs in your bag for the session you actually have planned?",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "meet-two",
+    "section": "First look",
+    "title": "Meet the two.",
+    "note": "STRONG • Creatine + Electrolytes. CALM • Ashwagandha KSM-66®.",
+    "steps": [],
+    "layout": "duo",
+    "instagram": "Meet STRONG and CALM. Find both product galleries through the link in our bio. #ORYNB",
+    "facebook": "Meet the first two ORYN-B products. Open either gallery for a closer look at the pack. https://orynb.com/#products",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "handoff",
+    "section": "Field notes",
+    "title": "Close the training log.",
+    "note": "One clear sentence can make the next session easier to start.",
+    "steps": [
+      "Write the last completed set.",
+      "Note any change you made to the setup.",
+      "Leave one reminder for next time."
+    ],
+    "layout": "index-cards",
+    "instagram": "A useful note can be tiny: “Use the same bench setting as today.” Save this for the end of your session.",
+    "facebook": "At the end of a session, give your future self one detail worth remembering. Start with the equipment setting or the exercise order.",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "label-photo",
+    "section": "Label reading",
+    "title": "Keep both sides.",
+    "note": "When comparing products later, a front-only photo leaves out the small print.",
+    "steps": [
+      "Photograph the front straight on.",
+      "Capture the complete facts panel.",
+      "Save the directions and warnings alongside it."
+    ],
+    "layout": "field-guide",
+    "instagram": "Swipe through your photos before you leave the shelf. Can you read both the serving line and the directions? #LabelReading",
+    "facebook": "Keep the front, facts panel, directions and warnings together in your notes. A readable photo is easier to compare than a brand name from memory.",
+    "sku": "strong",
+    "source": "nih-label"
+  },
+  {
+    "id": "next-week",
+    "section": "Weekly review",
+    "title": "Pick one repeat.",
+    "note": "Look at last week’s calendar. Choose one routine you want to keep and reserve its place.",
+    "steps": [
+      "Choose a day that actually worked.",
+      "Write the routine in the next open slot.",
+      "Add the first thing you’ll need."
+    ],
+    "layout": "split-page",
+    "instagram": "One repeatable appointment is enough to put on the calendar today. #WeeklyRoutine",
+    "facebook": "Look back at the week you actually had. Choose one appointment worth repeating, pick its next slot and write what you’ll need.",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "inside-strong",
+    "section": "Product notes",
+    "title": "This is STRONG.",
+    "note": "Creatine + Electrolytes. Explore the upcoming ORYN-B tub from every angle.",
+    "steps": [],
+    "layout": "portrait",
+    "instagram": "STRONG, up close. Open the product gallery through the link in bio. #ORYNB",
+    "facebook": "Take a closer look at STRONG, our upcoming Creatine + Electrolytes powder. The gallery is open at https://orynb.com/#products",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "inventory",
+    "section": "Everyday routine",
+    "title": "Make the bag reset easy.",
+    "note": "Leave a short restock list inside the pocket where you keep the small things.",
+    "steps": [
+      "List the items you regularly forget.",
+      "Cross off what is already packed.",
+      "Refill what’s missing before closing the bag."
+    ],
+    "layout": "ruled-note",
+    "instagram": "Tape a small restock list inside your training bag. What would be on your first line?",
+    "facebook": "A restock list belongs where you unpack the bag. Write down what ran out before you put the bag away.",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "measure",
+    "section": "Label reading",
+    "title": "Read the unit twice.",
+    "note": "A number without its unit is an incomplete note. Keep the unit attached when copying a label.",
+    "steps": [
+      "Write the ingredient exactly as listed.",
+      "Copy the number and the unit.",
+      "Note the serving that number belongs to."
+    ],
+    "layout": "poster",
+    "instagram": "Save the full line when you save a label. #IngredientTransparency",
+    "facebook": "If you are copying an ingredient into your notes, copy its unit and serving line too. This keeps the entry understandable when you return to it.",
+    "sku": "strong",
+    "source": "nih-label"
+  },
+  {
+    "id": "scratch",
+    "section": "Launch offer",
+    "title": "Your scratch card.",
+    "note": "Buy 1, Get 1 Free when we launch. Scratch your card at orynb.com.",
+    "steps": [],
+    "layout": "ticket",
+    "instagram": "Your card is on our site. Scratch to reveal the launch offer, then enter your email for launch updates. Link in bio. #ORYNB",
+    "facebook": "The ORYN-B scratch card is open. Reveal your Buy 1, Get 1 Free launch offer at https://orynb.com/#offer",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "inside-calm",
+    "section": "Product notes",
+    "title": "Meet CALM.",
+    "note": "Ashwagandha KSM-66®. Find the green accent on the upcoming ORYN-B bottle.",
+    "steps": [],
+    "layout": "spotlight",
+    "instagram": "CALM, in its new packaging. See the full photo set through the link in bio. #ORYNB",
+    "facebook": "The green-accent bottle is CALM, our upcoming Ashwagandha KSM-66® product. View its gallery at https://orynb.com/#products",
+    "sku": "calm",
+    "source": "editorial"
+  },
+  {
+    "id": "two-lists",
+    "section": "Work routine",
+    "title": "Separate today from later.",
+    "note": "Move one task that can wait off today’s page. Give the remaining task a first action.",
+    "steps": [
+      "Circle the task that needs attention today.",
+      "Move a later item to its own list.",
+      "Write the first action beside today’s task."
+    ],
+    "layout": "cover-band",
+    "instagram": "Keep today’s first action visible. Save this for the next crowded workday.",
+    "facebook": "Two lists can fit on one piece of paper: what needs your attention today and what you want to revisit later. Give the first item a concrete starting point.",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "white-tub",
+    "section": "Packaging notes",
+    "title": "Spot the red accent.",
+    "note": "The red underline marks STRONG, our Creatine + Electrolytes tub.",
+    "steps": [],
+    "layout": "pedestal",
+    "instagram": "A closer look at the STRONG label. Link in bio for the first two products. #ORYNB",
+    "facebook": "The red underline belongs to STRONG. Browse the front and side views of the new tub at https://orynb.com/#products",
+    "sku": "strong",
+    "source": "editorial"
+  },
+  {
+    "id": "green-mark",
+    "section": "Packaging notes",
+    "title": "The green mark.",
+    "note": "CALM is the white bottle with the green underline. See the full product gallery at orynb.com.",
+    "steps": [],
+    "layout": "contact-sheet",
+    "instagram": "From the ORYN-B pack shelf: CALM. Find both galleries at the link in bio.",
+    "facebook": "Look for the green underline on the CALM bottle. The full gallery is available at https://orynb.com/#products",
+    "sku": "calm",
+    "source": "editorial"
+  }
+]

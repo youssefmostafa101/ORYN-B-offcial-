@@ -1,0 +1,26 @@
+{
+  "phase": "prelaunch",
+  "publishing_enabled": false,
+  "blog_enabled": false,
+  "social_enabled": false,
+  "gemini_enabled": false,
+  "free_project_verified": false,
+  "model": "gemini-3.5-flash-lite",
+  "daily_model_call_cap": 4,
+  "buffer_org": "6b12837d91fa4b2281d0d577",
+  "channels": {
+    "instagram": "6b1286bb8541f09ecb4072f2",
+    "facebook": "6b1286e98541f09ecb40743e"
+  },
+  "queue_ceiling": 7,
+  "lookahead_days": 2,
+  "hour_utc": 16,
+  "blog_days": [
+    1,
+    4
+  ],
+  "sources": {
+    "nih-label": "https://ods.od.nih.gov/factsheets/DietarySupplements-Consumer/",
+    "editorial": "https://orynb.com/"
+  }
+}

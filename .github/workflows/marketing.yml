@@ -1,0 +1,59 @@
+name: ORYN-B marketing
+on:
+  push:
+    branches: [marketing/integration]
+  schedule:
+    - cron: '23 8 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: Operation
+        options: [check, run, probe, report]
+        default: check
+permissions:
+  contents: read
+concurrency:
+  group: oryn-marketing
+  cancel-in-progress: false
+jobs:
+  operate:
+    if: github.repository == 'youssefmostafa101/ORYN-B-offcial-'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install rendering dependencies
+        run: python -m pip install "Pillow==12.2.0" "fonttools[woff]==4.62.1"
+      - name: Validate sources and render
+        run: |
+          git config user.name "ORYN-B editorial"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python marketing/verify.py
+      - name: Preserve verified editions on the integration branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/marketing/integration'
+        run: |
+          git add marketing/examples content/generated-blog.json blog sitemap.xml
+          git diff --cached --quiet || git commit -m 'Render checked creative editions and rebuild journal'
+          git push origin HEAD:marketing/integration
+      - name: Run pre-launch operation
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODE: ${{ inputs.mode || 'run' }}
+        run: python marketing/engine.py "$MODE"
+      - name: Weekly report
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          if [ "$(date -u +%u)" = 7 ]; then
+            python marketing/engine.py report >> "$GITHUB_STEP_SUMMARY"
+          fi
