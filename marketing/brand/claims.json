@@ -1,0 +1,65 @@
+{
+  "revision": "2026-12-04",
+  "phase": "prelaunch",
+  "approved": [
+    {
+      "id": "names",
+      "copy": "STRONG — Creatine + Electrolytes. CALM — Ashwagandha KSM-66®.",
+      "basis": "Owner brief, storefront, front panels and matching Supliful catalogs",
+      "channels": [
+        "social",
+        "email",
+        "journal"
+      ]
+    },
+    {
+      "id": "offer",
+      "copy": "Buy 1, Get 1 Free when we launch.",
+      "basis": "Current owner brief and live scratch card",
+      "channels": [
+        "social",
+        "email",
+        "journal"
+      ]
+    },
+    {
+      "id": "position",
+      "copy": "STRONG BODY. CALM MIND.",
+      "basis": "Brand positioning; avoid juxtaposing with outcome or medical promises",
+      "channels": [
+        "social",
+        "email",
+        "journal"
+      ]
+    }
+  ],
+  "supplierMatched": [
+    {
+      "sku": "STRONG",
+      "source": "https://supliful.com/catalog/creatine-hydration-powder",
+      "serving": "10 g scoop, lemon, 300 g",
+      "facts": "Creatine monohydrate 5,000 mg; magnesium as malate 60 mg; sodium from sea salt 1,000 mg; potassium from potassium chloride 200 mg. Natural flavors, stevia leaf extract, silicon dioxide.",
+      "status": "Hold automated quantity, directions, sodium suitability and benefit copy until final back panel reviewed."
+    },
+    {
+      "sku": "CALM",
+      "source": "https://supliful.com/catalog/ashwagandha-plus-capsules",
+      "serving": "2 capsules; 60 capsules total",
+      "facts": "KSM-66 extract 600 mg; L-arginine 300 mg; maca 150 mg; Panax ginseng 100 mg; shatavari 50 mg; D3 20 mcg; B6 2.5 mg; B12 25 mcg. HPMC capsule.",
+      "status": "Hold automated quantity, directions, benefits and badge copy pending final back panel. CALM halal listing is not corroborated by the current catalog badge set."
+    }
+  ],
+  "safety": "Both supplier pages carry dose-limit, medical-status and seal/storage warnings. Preserve exact final label warnings. NIH NCCIH advises avoiding ashwagandha during pregnancy and breastfeeding. No individualized advice or blanket pair-use assurance.",
+  "safetySource": "https://www.nccih.nih.gov/health/ashwagandha",
+  "excluded": [
+    "Independent certification",
+    "FDA approval",
+    "Customer results",
+    "Cortisol or disease outcomes",
+    "Guaranteed change in four weeks",
+    "Absolute safety",
+    "Prices and dates",
+    "Universal suitability"
+  ],
+  "disclaimer": "These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+}
